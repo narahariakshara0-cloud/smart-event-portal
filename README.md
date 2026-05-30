@@ -17,6 +17,9 @@ A React-based event management application that allows users to:
 - Local Storage
 
 ## Features
+## Live Demo
+
+https://smart-event-portal-three.vercel.app
 
 - User Registration
 - Event Registration
